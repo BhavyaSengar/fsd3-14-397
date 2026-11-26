@@ -32,4 +32,14 @@ If property is not available then it is initilized bith NULL.
 Any Components includes Styles
 1. External CSS = create style in index.css and use in component
 2. Internal CSS = create property as object like
+const qtyStyle = {
+    fontSize:"1rem",
+    color:"blue",
+    textAlign:"center",
+    backgroundColor:"Yellow",
+    padding:"10px"
+  }
+  then apply with style attribute and pass the object
 3. Inline CSS = in this method we use two curly brackets with style attribute. All the CSS property must be single word. For example - text-align becomes textAlign (camelCase)
+rafce - arrow
+rfce - function
