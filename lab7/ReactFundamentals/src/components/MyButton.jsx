@@ -1,0 +1,20 @@
+import { useState } from "react";
+
+const MyButton = () => {
+  const [counter, setCounter] = useState(0);
+  const handelClick = () => {
+    setCounter(counter + 1);
+  };
+  const handelClick2 = () => {
+    setCounter(counter - 1);
+  };
+  return (
+    <>
+      <button onClick={handelClick}>Clicked {counter}</button>
+      <button onClick={handelClick2}>Clicked {counter}</button>
+      <hr></hr>
+    </>
+  );
+};
+
+export default MyButton;
